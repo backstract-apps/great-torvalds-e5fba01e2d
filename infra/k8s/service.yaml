@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: great-torvalds-e5fba01e2d-srv
+  namespace: apps-prod
+spec:
+  selector:
+    app: great-torvalds-e5fba01e2d
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
